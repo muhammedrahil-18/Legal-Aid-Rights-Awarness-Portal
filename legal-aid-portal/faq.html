@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Frequently asked questions about free legal aid, eligibility under Indian law, NALSA, legal information vs legal advice, and finding official legal resources." />
+  <title>FAQ | Legal Aid &amp; Rights Awareness Portal</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/dark-mode.css" />
+</head>
+<body>
+  <div class="top-notice-bar">
+    <div class="container top-notice-bar__inner">
+      <p class="top-notice-bar__text">
+        <span data-icon="info" data-icon-size="15"></span>
+        <span>General Legal Information &amp; Awareness Portal (India) — Not professional legal advice.</span>
+      </p>
+      <span class="top-notice-bar__helpline">
+        <span data-icon="phone" data-icon-size="14"></span>
+        National Legal Aid Helpline (NALSA): 15100
+      </span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Legal Aid & Rights Awareness Portal Home">
+        <span class="brand__logo" data-icon="scale" data-icon-size="22"></span>
+        <span class="brand__text">
+          <span class="brand__title">Legal Aid &amp; Rights Portal</span>
+          <span class="brand__tagline">Citizen Awareness Initiative · India</span>
+        </span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="rights.html" class="nav-link">Know Your Rights</a></li>
+          <li><a href="legal-aid.html" class="nav-link">Free Legal Aid</a></li>
+          <li><a href="resources.html" class="nav-link">Contact &amp; Resources</a></li>
+          <li><a href="faq.html" class="nav-link is-active" aria-current="page">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+          <span data-theme-icon></span>
+          <span data-theme-label>Dark</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-toggle" data-mobile-menu-toggle aria-expanded="false" aria-label="Open navigation menu" data-icon="menu" data-icon-size="20"></button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" data-mobile-nav>
+      <ul class="mobile-nav__list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="rights.html" class="nav-link">Know Your Rights</a></li>
+        <li><a href="legal-aid.html" class="nav-link">Free Legal Aid</a></li>
+        <li><a href="resources.html" class="nav-link">Contact &amp; Resources</a></li>
+        <li><a href="faq.html" class="nav-link is-active" aria-current="page">FAQ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>FAQ</span>
+        </nav>
+        <h1 class="page-header__title">Frequently Asked Questions</h1>
+        <p class="page-header__subtitle">
+          Clear, simple answers to common questions about free legal aid, NALSA, general eligibility, legal awareness vs. legal advice, and official portals in India.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="search-box search-box--bordered" style="margin-bottom:22px;max-width:560px;">
+          <span class="search-box__icon" data-icon="search" data-icon-size="18"></span>
+          <label for="faqSearchInput" class="sr-only">Search frequently asked questions</label>
+          <input
+            id="faqSearchInput"
+            type="search"
+            class="search-box__input"
+            placeholder="Search FAQs (e.g., NALSA, legal aid, RTI, advice, Lok Adalat)..."
+          />
+        </div>
+
+        <div id="faqFilterBar" class="filter-bar" role="region" aria-label="Filter FAQs by category"></div>
+
+        <div class="faq-controls">
+          <p id="faqResultCount" class="search-results-meta" style="margin:0;"></p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="faqExpandAllBtn" class="btn btn--outline btn--sm">Expand All</button>
+            <button type="button" id="faqCollapseAllBtn" class="btn btn--outline btn--sm">Collapse All</button>
+          </div>
+        </div>
+
+        <div id="faqAccordionList" class="faq-list"></div>
+
+        <div class="disclaimer-box" style="margin-top:44px;">
+          <span data-icon="alert-triangle" data-icon-size="22"></span>
+          <div>
+            <h2 class="disclaimer-box__title">Need Official Legal-Aid Guidance?</h2>
+            <p>
+              Answers on this page provide general legal information only. If you need assistance with a specific matter, please visit <a href="legal-aid.html" style="text-decoration:underline;font-weight:600;">Free Legal Aid</a> or contact NALSA on the toll-free helpline <strong>15100</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:14px;">
+            <span class="brand__logo" data-icon="scale" data-icon-size="22"></span>
+            <span class="brand__text">
+              <span class="brand__title" style="color:#ffffff;">Legal Aid &amp; Rights Portal</span>
+              <span class="brand__tagline" style="color:#94a3b8;">College Community Awareness Project</span>
+            </span>
+          </div>
+          <p style="font-size:0.9rem;line-height:1.6;margin:0;">
+            Making basic Indian legal rights, free legal-aid knowledge, and official government resources easier for citizens to discover and understand.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Portal Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rights.html">Know Your Rights</a></li>
+            <li><a href="legal-aid.html">Free Legal Aid</a></li>
+            <li><a href="resources.html">Contact &amp; Resources</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Official Portals</h3>
+          <ul class="footer-links">
+            <li><a href="https://nalsa.gov.in/" target="_blank" rel="noopener noreferrer">NALSA (nalsa.gov.in)</a></li>
+            <li><a href="https://karnataka.nalsa.gov.in/" target="_blank" rel="noopener noreferrer">Karnataka SLSA</a></li>
+            <li><a href="https://doj.gov.in/" target="_blank" rel="noopener noreferrer">Department of Justice</a></li>
+            <li><a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener noreferrer">India Code</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Verified Helplines &amp; Contacts</h3>
+          <ul class="footer-links">
+            <li>NALSA Toll-Free Helpline: <strong>15100</strong></li>
+            <li>NALSA Email: nalsa-dla@nic.in</li>
+            <li>KSLSA Email: mskar-slsa@hck.gov.in</li>
+            <li>KSLSA Office: 080-22111730</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <strong>Disclaimer:</strong> This website provides general legal information and awareness only and does not offer professional legal advice, determine eligibility, or provide legal representation.
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Legal Aid &amp; Rights Awareness Portal — College Community Project.</span>
+        <span>Frontend Ready for Future Spring Boot &amp; MySQL Integration</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top" title="Back to top" data-icon="arrow-up" data-icon-size="20"></button>
+
+  <script defer src="js/data.js"></script>
+  <script defer src="js/api.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/faq.js"></script>
+  <script defer src="js/chatbot.js"></script>
+</body>
+</html>
